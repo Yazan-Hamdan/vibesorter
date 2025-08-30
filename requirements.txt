@@ -1,0 +1,8 @@
+langchain>=0.3.27
+langchain-core>=0.3.17
+langchain-openai>=0.3.32
+langchain-anthropic>=0.3.19
+langchain-google-genai>=2.1.0
+pydantic>=2.0.0
+python-dotenv>=1.0.0
+typing-extensions>=4.5.0
